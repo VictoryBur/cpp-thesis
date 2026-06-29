@@ -86,14 +86,13 @@
 
 ### Архитектура CareerMLP\_Additive
 
-![Архитектура CareerMLP_Additive](assets/careermlp.pdf)**
+![Архитектура CareerMLP_Additive](assets/careermlp.pdf)
 
 Основная модель. Признаки конкатенируются и проходят через 3-слойный MLP с остаточной связью; выход проецируется в пространство эмбеддингов ролей для косинусного ранжирования. Функция потерь: CrossEntropy + label smoothing 0.1. Оптимизатор: AdamW + ReduceLROnPlateau.
 
 Также обучена альтернативная архитектура **CareerMLP\_Gated** с softmax-взвешиванием ветвей — используется только для диагностики routing-сети.
 
-![Архитектура CareerMLP_Gated](assets/careermlp_gated.pdf)**
-
+![Архитектура CareerMLP_Gated](assets/careermlp_gated.pdf)
 ---
 
 ## Результаты
